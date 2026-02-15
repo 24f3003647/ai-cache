@@ -1,0 +1,5 @@
+flask
+anthropic
+sentence-transformers
+numpy
+python-dotenv
