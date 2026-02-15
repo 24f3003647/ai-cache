@@ -3,3 +3,5 @@ anthropic
 sentence-transformers
 numpy
 python-dotenv
+gunicorn
+torch
